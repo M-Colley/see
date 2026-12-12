@@ -6,7 +6,9 @@
   (`zscore`, `zscore_robust`, `iqr`, `ci`, `eti`, `hdi`, `bci`). It shows a half
   violin and the observations as dots for each variable, highlights outliers
   and labels them with their ID or row number. For grouped data frames, it
-  shows one half violin per group (#262).
+  shows one half violin per group. Lines show the lower and upper bounds that
+  `check_outliers()` uses to flag values, per variable and group, with a legend
+  that names each method and its threshold (#262).
 
 - `plot()` for `check_outliers()` adds alternative text that reports how many
   observations are flagged and by which methods (#127).

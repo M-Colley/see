@@ -18,7 +18,10 @@
 #'   observations as dots for each variable, with outliers highlighted and
 #'   labelled by their ID (if `ID` was used in `check_outliers()`) or row
 #'   number. For data grouped with `datawizard::data_group()` or
-#'   `dplyr::group_by()`, the plot shows one half violin per group.
+#'   `dplyr::group_by()`, the plot shows one half violin per group. Dashed and
+#'   dotted lines show the lower and upper bounds of each method on the scale of
+#'   the data, computed per variable and group. The legend names each method
+#'   and its threshold.
 #'
 #' `type = "dots"` is only used for outlier plots of fitted models; for
 #' outlier plots of raw data values, `type` should be one of the other options.
@@ -69,7 +72,7 @@
 #' plot(check_outliers(mt2$mpg, method = "zscore"), type = "bars")
 #' @examplesIf require("ggrepel")
 #' plot(check_outliers(mt2[-3], method = "mahalanobis", ID = "ID"))
-#' @examplesIf require("ggrepel") && require("ggdist")
+#' @examplesIf require("ggrepel")
 #' plot(check_outliers(mt2[-4], method = "zscore_robust", ID = "ID"), type = "violin")
 #' @export
 plot.see_check_outliers <- function(
