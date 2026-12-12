@@ -2,6 +2,12 @@
 
 ## Changes
 
+- `plot()` for `check_outliers()` gets `type = "violin"` for univariate methods
+  (`zscore`, `zscore_robust`, `iqr`, `ci`, `eti`, `hdi`, `bci`). It shows a half
+  violin and the observations as dots for each variable, highlights outliers
+  and labels them with their ID or row number. For grouped data frames, it
+  shows one half violin per group (#262).
+
 - `plot()` for `check_outliers()` adds alternative text that reports how many
   observations are flagged and by which methods (#127).
 
