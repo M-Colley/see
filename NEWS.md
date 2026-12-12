@@ -2,6 +2,11 @@
 
 ## Changes
 
+- New `plot()` method for `check_autocorrelation()`. It draws the residual
+  autocorrelogram with bounds at `+-1.96 / sqrt(n)`. It requires the
+  *performance* version that stores the `acf` attribute
+  (easystats/performance#274).
+
 - `plot()` for `check_outliers()` adds alternative text that reports how many
   observations are flagged and by which methods (#127).
 
