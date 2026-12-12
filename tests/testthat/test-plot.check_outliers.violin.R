@@ -1,5 +1,4 @@
 skip_if_not_installed("performance")
-skip_if_not_installed("ggdist")
 skip_if_not_installed("ggrepel")
 
 test_that("type = 'violin' shows univariate outliers with labels", {

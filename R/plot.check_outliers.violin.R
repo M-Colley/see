@@ -88,7 +88,6 @@
   colors = c("#3aaf85", "#1b6ca8", "#cd201f"),
   ...
 ) {
-  insight::check_if_installed("ggdist")
   if (!all(methods %in% .univariate_outlier_methods)) {
     insight::format_error(
       paste0(
